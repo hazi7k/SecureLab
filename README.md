@@ -1,5 +1,4 @@
 # SecureLab
-<<<<<<< HEAD
 
 SecureLab is a cybersecurity learning platform built with Flask.
 
