@@ -23,4 +23,3 @@ Users can register, log in, and complete security-focused labs covering common w
 - Admin lab management
 =======
 Secure software development platform demonstrating authentication, authorisation, security testing, vulnerability analysis and defensive coding practices.
->>>>>>> 5509bb611099d3fadc32779acfd57a27b229d038
