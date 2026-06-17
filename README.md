@@ -21,6 +21,5 @@ Users can register, log in, and complete security-focused labs covering common w
 - Vulnerability challenges
 - Progress tracking
 - Admin lab management
-=======
 
 Secure software development platform demonstrating authentication, authorisation, security testing, vulnerability analysis and defensive coding practices.
